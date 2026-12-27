@@ -1,10 +1,21 @@
-import { Component } from 'react';
+import React from "react";
 
-export default class ErrorBoundary extends Component {
-  state = { failed: false };
-  static getDerivedStateFromError() { return { failed: true }; }
+class ErrorBoundary extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
   render() {
-    if (!this.state.failed) return this.props.children;
-    return <main><h1>Something went wrong</h1><button onClick={() => window.location.reload()}>Reload</button></main>;
+    if (this.state.hasError) {
+      return <h2>Something went wrong.</h2>;
+    }
+    return this.props.children;
   }
 }
+
+export default ErrorBoundary;
