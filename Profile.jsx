@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button, Field } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button, Field } from './ui.jsx';
 
 const extra = {
   student: [['class_name', 'Class'], ['school_name', 'School']],

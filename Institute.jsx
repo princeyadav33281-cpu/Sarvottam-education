@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import QRCode from 'qrcode';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button, Field } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button, Field } from './ui.jsx';
 
 const values = (e) => { e.preventDefault(); return Object.fromEntries(new FormData(e.currentTarget)); };
 const Pick = ({ label, name, list, ...props }) => <label className="field">{label}<select name={name} required {...props}><option value="">Choose</option>{list.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></label>;

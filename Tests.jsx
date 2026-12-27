@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button, Field } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button, Field } from './ui.jsx';
 
 const columns = ['subject', 'topic', 'kind', 'question', 'option_a', 'option_b', 'option_c', 'option_d', 'answer', 'explanation'];
 const names = { daily: 'Daily practice', chapter: 'Chapter tests', weekly: 'Weekly tests', monthly: 'Monthly tests', mock: 'Full mock tests' };

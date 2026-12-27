@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { supabase } from '../lib/supabase.js';
-import { Button, Field } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { Button, Field } from './ui.jsx';
 
 export function Admission() {
   const [message, setMessage] = useState('');

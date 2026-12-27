@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button } from './ui.jsx';
 
 export default function Admin() {
   const { profile: me } = useAuth();

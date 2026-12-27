@@ -1,7 +1,7 @@
 import { Navigate, Outlet } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext.jsx';
+import { useAuth } from './AuthContext.jsx';
 import { Button } from './ui.jsx';
-import { supabase } from '../lib/supabase.js';
+import { supabase } from './supabase.js';
 
 // Screen guard only. The database policies are what protect the data.
 export default function ProtectedRoute({ roles }) {

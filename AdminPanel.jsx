@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button, Field } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button, Field } from './ui.jsx';
 
 // name: [table, select, search column, filter column, filter values]
 const reports = {

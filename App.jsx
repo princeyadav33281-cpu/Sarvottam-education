@@ -1,23 +1,25 @@
 import { Routes, Route } from 'react-router-dom';
-import Layout from './components/Layout.jsx';
-import ProtectedRoute from './components/ProtectedRoute.jsx';
-import Home from './pages/Home.jsx';
-import Login from './pages/Login.jsx';
-import Dashboard from './pages/Dashboard.jsx';
-import Profile from './pages/Profile.jsx';
-import Admin from './pages/Admin.jsx';
-import UpdatePassword from './pages/UpdatePassword.jsx';
-import Study from './pages/Study.jsx';
-import Manage from './pages/Manage.jsx';
-import Exams from './pages/Exams.jsx';
-import Courses from './pages/Courses.jsx';
-import Tests from './pages/Tests.jsx';
-import Attempt from './pages/Attempt.jsx';
-import Library from './pages/Library.jsx';
-import Institute from './pages/Institute.jsx';
-import { Admission, Verify } from './pages/Public.jsx';
-import AdminPanel from './pages/AdminPanel.jsx';
-import NotFound from './pages/NotFound.jsx';
+
+import Layout from './Layout.jsx';
+import ProtectedRoute from './ProtectedRoute.jsx';
+
+import Home from './Home.jsx';
+import Login from './Login.jsx';
+import Dashboard from './Dashboard.jsx';
+import Profile from './Profile.jsx';
+import Admin from './Admin.jsx';
+import UpdatePassword from './UpdatePassword.jsx';
+import Study from './Study.jsx';
+import Manage from './Manage.jsx';
+import Exams from './Exams.jsx';
+import Courses from './Courses.jsx';
+import Tests from './Tests.jsx';
+import Attempt from './Attempt.jsx';
+import Library from './Library.jsx';
+import Institute from './Institute.jsx';
+import { Admission, Verify } from './Public.jsx';
+import AdminPanel from './AdminPanel.jsx';
+import NotFound from './NotFound.jsx';
 
 export default function App() {
   return (
@@ -30,6 +32,7 @@ export default function App() {
         <Route path="register" element={<Login mode="register" />} />
         <Route path="forgot" element={<Login mode="forgot" />} />
         <Route path="update-password" element={<UpdatePassword />} />
+
         <Route element={<ProtectedRoute />}>
           <Route path="dashboard" element={<Dashboard />} />
           <Route path="profile" element={<Profile />} />
@@ -41,13 +44,16 @@ export default function App() {
           <Route path="courses/:id?" element={<Courses />} />
           <Route path="exams/:id?" element={<Exams />} />
         </Route>
+
         <Route element={<ProtectedRoute roles={['teacher', 'admin', 'super_admin']} />}>
           <Route path="manage" element={<Manage />} />
         </Route>
+
         <Route element={<ProtectedRoute roles={['admin', 'super_admin']} />}>
           <Route path="admin" element={<Admin />} />
           <Route path="panel" element={<AdminPanel />} />
         </Route>
+
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

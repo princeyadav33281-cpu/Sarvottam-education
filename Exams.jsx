@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { supabase } from '../lib/supabase.js';
-import { Button } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { Button } from './ui.jsx';
 
 const kinds = { course: 'Courses', pyq: 'Previous year questions', plan: 'Preparation plans', note: 'Notes' };
 const safeLink = (url, label) => url?.startsWith('https://') && <a href={url} target="_blank" rel="noreferrer">{label}</a>;

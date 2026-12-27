@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button, Field } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button, Field } from './ui.jsx';
 
 const categories = { book: 'PDF books', ncert: 'NCERT materials', bihar_notes: 'Bihar Board notes', chapter_notes: 'Chapter notes', worksheet: 'Worksheets', model_paper: 'Model papers', previous_paper: 'Previous year papers', formula_sheet: 'Formula sheets', revision_notes: 'Revision notes', current_affairs: 'Current affairs', static_gk: 'Static GK' };
 const grades = Array.from({ length: 12 }, (_, i) => i + 1);

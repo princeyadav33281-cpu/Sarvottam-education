@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { supabase } from '../lib/supabase.js';
-import { Button } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { Button } from './ui.jsx';
 
 function Result({ id }) {
   const [r, setR] = useState(null);

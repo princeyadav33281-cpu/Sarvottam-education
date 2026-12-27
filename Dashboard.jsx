@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { supabase } from '../lib/supabase.js';
-import { useAuth } from '../context/AuthContext.jsx';
-import { Button, Card } from '../components/ui.jsx';
+import { supabase } from './supabase.js';
+import { useAuth } from './AuthContext.jsx';
+import { Button, Card } from './ui.jsx';
 
 const titles = { student: 'Student', teacher: 'Teacher', parent: 'Parent', admin: 'Admin', super_admin: 'Super Admin' };
 
